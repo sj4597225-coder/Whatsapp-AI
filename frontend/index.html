@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseWA — Custom WhatsApp Web Client</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+</head>
+<body>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- QR Login View (shown when not connected) -->
+  <section id="qr-view" class="qr-view hidden"></section>
+
+  <!-- Main 3-Panel Messaging Workspace -->
+  <main id="app-shell" class="app-shell hidden">
+    <nav id="left-nav" class="left-nav" aria-label="Primary Navigation"></nav>
+    <aside id="chat-sidebar" class="chat-sidebar" aria-label="Conversations"></aside>
+    <section id="chat-main" class="chat-main" aria-label="Active Conversation">
+      <header id="chat-header" class="chat-header hidden"></header>
+      <div id="message-list" class="message-list"></div>
+      <footer id="message-composer" class="message-composer hidden"></footer>
+    </section>
+    <aside id="contact-panel" class="contact-panel hidden" aria-label="Conversation Details"></aside>
+    <section id="automations-view" class="automations-view hidden" aria-label="Automations Studio"></section>
+  </main>
+
+  <!-- Modals -->
+  <div id="media-viewer-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+  <div id="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+  <div id="forward-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+  <div id="automation-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>
